@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Brand CSS variables */
+:root {
+  --sky: #4A90D9;
+  --mint: #2ECC71;
+  --coral: #FF6B6B;
+  --sun: #FFD93D;
+  --purple: #9B59B6;
+  --navy: #0A2540;
+  --green: #27ae60;
+}
+
+/* Body defaults — inside @layer so Tailwind utilities can override */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #f1f5f9; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+}
